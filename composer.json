@@ -1,6 +1,6 @@
 {
   "name": "kladero/veratag-craft-plugin",
-  "description": "vera[tag] for Craft CMS: synchronizes verifiable content disclosures and serves them on qualifying pages.",
+  "description": "Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on Craft CMS sites.",
   "type": "craft-plugin",
   "license": "GPL-2.0-or-later",
   "keywords": [
@@ -23,8 +23,8 @@
     }
   ],
   "support": {
-    "issues": "https://github.com/kladero/veratag-craft-plugin/issues",
-    "source": "https://github.com/kladero/veratag-craft-plugin"
+    "issues": "https://github.com/kladero-official/veratag-craft-plugin/issues",
+    "source": "https://github.com/kladero-official/veratag-craft-plugin"
   },
   "require": {
     "php": ">=8.4.0 <8.5.0",

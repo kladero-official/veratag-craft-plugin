@@ -104,10 +104,10 @@ php craft plugin/install veratag
 If the package is not yet available from your package registry, add this repository first:
 
 ```bash
-composer config repositories.veratag vcs https://github.com/kladero/veratag-craft-plugin
+composer config repositories.veratag vcs https://github.com/kladero-official/veratag-craft-plugin
 ```
 
-**Prefer a ZIP?** Download the release ZIP from the [GitHub releases page](https://github.com/kladero/veratag-craft-plugin/releases), unpack it as `packages/veratag` in your project, register it as a Composer path repository (`composer config repositories.veratag path packages/veratag`), and require `kladero/veratag-craft-plugin:*@dev`. Then install the plugin as above.
+**Prefer a ZIP?** Download the release ZIP from the [GitHub releases page](https://github.com/kladero-official/veratag-craft-plugin/releases), unpack it as `packages/veratag` in your project, register it as a Composer path repository (`composer config repositories.veratag path packages/veratag`), and require `kladero/veratag-craft-plugin:*@dev`. Then install the plugin as above.
 
 Installing the plugin creates its database tables. The **vera[tag]** entry then appears in the control-panel navigation.
 
@@ -401,7 +401,7 @@ The admin UI includes a compatibility check against the vera[tag] backend. When 
 
 ## Contributing and reporting issues
 
-Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero/veratag-craft-plugin/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
+Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero-official/veratag-craft-plugin/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
 
 For a useful report, include your Craft CMS and PHP versions, the vera[tag] plugin version, the affected control-panel page or feature, and steps to reproduce the problem. **Redact all credentials and personal data.**
 
